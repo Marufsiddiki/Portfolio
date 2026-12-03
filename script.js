@@ -28,6 +28,16 @@ menuToggle.addEventListener('click', () => {
 });
 
 navLinks.forEach((link) => link.addEventListener('click', closeMenu));
+const homeLink = document.querySelector('.nav-link[href="#home"]');
+homeLink.addEventListener('click', (event) => {
+  event.preventDefault();
+  if (window.location.hash !== '#home') window.history.pushState(null, '', '#home');
+  const root = document.documentElement;
+  const previousScrollBehavior = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  window.scrollTo(0, 0);
+  root.style.scrollBehavior = previousScrollBehavior;
+});
 window.addEventListener('resize', () => {
   if (window.innerWidth > 650) closeMenu();
 });
