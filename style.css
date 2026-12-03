@@ -57,7 +57,7 @@ main { position: relative; z-index: 3; }
 .hero-grain { z-index: 2; opacity: .12; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E"); pointer-events: none; }
 .hero-layout { display: grid; width: min(var(--page-width), calc(100% - 64px)); grid-template-columns: minmax(0, 1.3fr) minmax(300px, .7fr); align-items: center; gap: clamp(32px, 5vw, 72px); margin: 0 auto; }
 .hero-content { position: relative; z-index: 3; width: 100%; min-width: 0; animation: hero-enter .9s .12s both cubic-bezier(.2,.7,.25,1); }
-.hero-portrait { position: relative; z-index: 3; display: flex; width: clamp(300px, 28vw, 350px); aspect-ratio: 1; justify-content: flex-end; overflow: hidden; margin: 0; border: 1px solid rgba(201, 242, 119, .9); border-radius: 12px; box-shadow: 0 0 0 5px rgba(201, 242, 119, .045), 0 0 30px rgba(201, 242, 119, .16); animation: hero-photo-enter .9s .22s both cubic-bezier(.2,.7,.25,1); }
+.hero-portrait { position: relative; z-index: 3; right: -12px; display: flex; width: clamp(280px, 26vw, 330px); aspect-ratio: 1; justify-content: flex-end; overflow: hidden; margin: 0; border: 1px solid rgba(201, 242, 119, .9); border-radius: 12px; box-shadow: 0 0 0 5px rgba(201, 242, 119, .045), 0 0 30px rgba(201, 242, 119, .16); animation: hero-photo-enter .9s .22s both cubic-bezier(.2,.7,.25,1); }
 .hero-profile { display: block; width: 100%; height: 100%; opacity: 1; object-fit: cover; object-position: center; }
 .eyebrow, .project-meta, .project-group-title > span, .education-date, .window-caption, .visual-label { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; }
 .status-dot { display: inline-block; flex: 0 0 auto; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(201, 242, 119, .55); }
@@ -236,7 +236,7 @@ main { position: relative; z-index: 3; }
 @media (max-width: 768px) {
   .hero { min-height: 100svh; height: auto; align-items: stretch; }
   .hero-layout { display: flex; flex-direction: column; gap: 22px; margin: 0 auto; padding-top: calc(var(--nav-height) + 25px); padding-bottom: 88px; }
-  .hero-portrait { order: -1; justify-content: center; }
+  .hero-portrait { right: 0; order: -1; justify-content: center; }
   .hero-portrait { width: clamp(180px, 56vw, 260px); }
   .hero-content { width: 100%; text-align: center; }
   .hero-role { justify-content: center; text-align: center; }
