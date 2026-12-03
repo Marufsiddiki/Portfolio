@@ -209,8 +209,8 @@ main { position: relative; z-index: 3; }
 .footer-brand { color: var(--ink); font-family: var(--sans); font-size: 15px; font-weight: 700; }
 .back-top { color: #c7cdc5; transition: color .3s ease-in-out; }.back-top:hover { color: var(--accent); }
 
-.reveal { opacity: 0; transform: translateY(22px) scale(.96); transition: opacity .7s ease-in-out, transform .7s cubic-bezier(.16, 1, .3, 1); }
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.reveal { opacity: 0; filter: blur(6px); transform: perspective(1000px) translateY(42px) scale(.78) rotateX(10deg); transform-origin: center bottom; transition: opacity .75s ease, filter .75s ease, transform .9s cubic-bezier(.16, 1.25, .3, 1); }
+.reveal.is-visible { opacity: 1; filter: blur(0); transform: perspective(1000px) translateY(0) scale(1) rotateX(0); }
 .skills-grid .reveal:nth-child(2), .project-grid .reveal:nth-child(2) { transition-delay: .08s; }
 .skills-grid .reveal:nth-child(3), .project-grid .reveal:nth-child(3) { transition-delay: .16s; }
 .skills-grid .reveal:nth-child(4) { transition-delay: .24s; }
@@ -221,7 +221,7 @@ main { position: relative; z-index: 3; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal { opacity: 1; filter: none; transform: none; }
 }
 @media (max-width: 850px) {
   :root { --nav-height: 68px; }
