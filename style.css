@@ -185,7 +185,7 @@ main { position: relative; z-index: 3; }
 .education-entry h3 { max-width: 480px; margin: 16px 0 6px; font-family: var(--display); font-size: clamp(24px, 3.1vw, 36px); font-weight: 500; line-height: 1.25; }
 .education-location { margin: 0; color: var(--muted); font-size: 12px; }
 .education-degree { margin: 26px 0 24px; color: #dfe3dc; font-size: 14px; }.education-degree span { color: var(--muted); }
-.education-foot { display: flex; align-items: baseline; justify-content: space-between; max-width: 420px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 9px; text-transform: uppercase; letter-spacing: .06em; }
+.education-foot { display: flex; align-items: baseline; justify-content: space-between; max-width: 420px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
 .education-foot strong { color: var(--accent); font-family: var(--sans); font-size: 22px; font-weight: 600; letter-spacing: 0; }.education-foot small { color: var(--dim); font-size: 11px; font-weight: 400; }
 
 .contact-section { padding-bottom: 29px; background: var(--section-glass); }
