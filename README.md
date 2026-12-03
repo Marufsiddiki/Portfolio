@@ -27,7 +27,7 @@ Then open [http://localhost:5500](http://localhost:5500) in your browser.
 
 ## Contact form setup
 
-The contact form uses Formspree. Replace `YOUR_FORM_ID` in `index.html` with your Formspree form ID to enable submissions.
+The contact form submits to its configured Formspree endpoint. If you fork this project, replace the form's `action` URL in `index.html` with your own Formspree endpoint.
 
 ## Project structure
 
