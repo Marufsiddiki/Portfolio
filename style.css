@@ -58,7 +58,7 @@ main { position: relative; z-index: 3; }
 .hero-layout { display: grid; width: min(var(--page-width), calc(100% - 64px)); grid-template-columns: minmax(0, 1.3fr) minmax(300px, .7fr); align-items: center; gap: clamp(32px, 5vw, 72px); margin: 0 auto; }
 .hero-content { position: relative; z-index: 3; width: 100%; min-width: 0; animation: hero-enter .9s .12s both cubic-bezier(.2,.7,.25,1); }
 .hero-portrait { position: relative; z-index: 3; display: flex; justify-content: flex-end; margin: 0; animation: hero-photo-enter .9s .22s both cubic-bezier(.2,.7,.25,1); }
-.hero-profile { display: block; width: clamp(300px, 28vw, 350px); aspect-ratio: 1; border: 1px solid rgba(201, 242, 119, .58); border-radius: 50%; object-fit: cover; object-position: center; box-shadow: 0 0 0 5px rgba(201, 242, 119, .045), 0 0 30px rgba(201, 242, 119, .16); }
+.hero-profile { display: block; width: clamp(300px, 28vw, 350px); aspect-ratio: 1; border: 1px solid rgba(201, 242, 119, .58); border-radius: 12px; background: rgba(241, 240, 233, .32); object-fit: cover; object-position: center; box-shadow: 0 0 0 5px rgba(201, 242, 119, .045), 0 0 30px rgba(201, 242, 119, .16); }
 .eyebrow, .project-meta, .project-group-title > span, .education-date, .window-caption, .visual-label { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; }
 .status-dot { display: inline-block; flex: 0 0 auto; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(201, 242, 119, .55); }
 .hero h1 { margin: 0; font-family: 'Sora', var(--sans); font-size: clamp(64px, 9vw, 118px); font-weight: 600; letter-spacing: -.035em; line-height: 1.08; }
