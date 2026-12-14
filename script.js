@@ -68,7 +68,7 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach((section) => sectionObserver.observe(section));
 
 const typedText = document.querySelector('.typed-text');
-const phrases = ['Full-Stack Java Developer', 'Web Developer'];
+const phrases = ['Full-Stack JavaScript Developer', 'Web Developer'];
 if (typedText && !reduceMotion) {
   let phraseIndex = 0;
   let characterIndex = 0;
